@@ -1,0 +1,5 @@
+Leonardo Dicaprio Actor 2500000,0
+Cristiano Ronaldo Footballer 4000000,0
+Jimmy Donaldson Blogger 1500000,0
+Mark Zuckerberg Entrepreneur 8888888,0
+Dwayne Johnson Actor 3000000,0
